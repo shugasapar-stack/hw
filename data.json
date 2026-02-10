@@ -1,0 +1,37 @@
+{
+  "coffee": [
+    {
+      "id": 1,
+      "name": "Americano",
+      "price": 250,
+      "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348",
+      "description": "Классический черный кофе без молока",
+      "volume": "250 мл",
+      "caffeine": "120 мг",
+      "roast": "Средняя",
+      "taste": ["Горький", "Насыщенный"]
+    },
+    {
+      "id": 2,
+      "name": "Cappuccino",
+      "price": 300,
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+      "description": "Эспрессо с молочной пеной",
+      "volume": "300 мл",
+      "caffeine": "110 мг",
+      "roast": "Средняя",
+      "taste": ["Мягкий", "Сливочный"]
+    },
+    {
+      "id": 3,
+      "name": "Latte",
+      "price": 320,
+      "image": "https://images.unsplash.com/photo-1521302080371-2f37b03f6a1c",
+      "description": "Нежный кофе с большим количеством молока",
+      "volume": "350 мл",
+      "caffeine": "90 мг",
+      "roast": "Светлая",
+      "taste": ["Сладкий", "Молочный"]
+    }
+  ]
+}

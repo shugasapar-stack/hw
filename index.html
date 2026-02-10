@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee & Go</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<style>
+  *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#0e0e0e;
+color:#fff;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 10%;
+}
+
+.hero-content h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+max-width:420px;
+opacity:.8;
+margin-bottom:35px;
+}
+
+.hero-content button{
+padding:15px 40px;
+border:none;
+border-radius:40px;
+background:#fff;
+font-weight:600;
+cursor:pointer;
+}
+
+/* SECTIONS */
+.section{
+padding:90px 8%;
+}
+
+.section h2{
+font-size:38px;
+margin-bottom:40px;
+}
+
+/* SCROLL MENU */
+.scroll{
+display:flex;
+gap:25px;
+overflow-x:auto;
+padding-bottom:15px;
+}
+
+.scroll::-webkit-scrollbar{
+height:6px;
+}
+
+.scroll::-webkit-scrollbar-thumb{
+background:#555;
+border-radius:10px;
+}
+
+/* CARD */
+.card{
+min-width:240px;
+background:#181818;
+border-radius:20px;
+padding:15px;
+}
+
+.card img{
+width:100%;
+height:180px;
+border-radius:15px;
+object-fit:cover;
+}
+
+.card h3{
+margin:15px 0 5px;
+}
+
+.card span{
+opacity:.7;
+}
+
+/* DESSERT */
+.dark{
+background:#141414;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.dessert{
+background:#1b1b1b;
+border-radius:20px;
+padding:15px;
+text-align:center;
+}
+
+.dessert img{
+width:100%;
+height:200px;
+border-radius:15px;
+object-fit:cover;
+margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+padding:40px;
+text-align:center;
+opacity:.5;
+}.hidden{display:none}
+
+.detail{
+min-height:100vh;
+padding:80px 8%;
+background:#0e0e0e;
+}
+
+.back{
+background:none;
+border:none;
+color:#fff;
+font-size:18px;
+margin-bottom:40px;
+cursor:pointer;
+opacity:.7;
+}
+
+.detail-box{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.detail-box img{
+width:100%;
+border-radius:25px;
+height:420px;
+object-fit:cover;
+}
+
+.detail-text h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.detail-text p{
+opacity:.8;
+max-width:420px;
+margin-bottom:25px;
+}
+
+.detail-text ul{
+line-height:2;
+opacity:.85;
+}
+
+@media(max-width:900px){
+.detail-box{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <h1>Coffee & Go</h1>
+    <p>Премиальный кофе. Медленный вкус. Большое удовольствие.</p>
+    <button>Смотреть меню</button>
+  </div>
+</header>
+
+<section class="section">
+  <h2>Наш кофе</h2>
+
+  <div class="scroll">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+      <h3>Американо</h3>
+      <span>250 ₽</span>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+      <h3>Капучино</h3>
+      <span>300 ₽</span>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1521302080371-2f37b03f6a1c">
+      <h3>Латте</h3>
+      <span>320 ₽</span>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+      <h3>Раф</h3>
+      <span>350 ₽</span>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772">
+      <h3>Флэт уайт</h3>
+      <span>330 ₽</span>
+    </div>
+  </div>
+</section>
+
+<section class="section dark">
+  <h2>Десерты</h2>
+
+  <div class="grid">
+    <div class="dessert">
+      <img src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb">
+      <h3>Чизкейк</h3>
+      <span>280 ₽</span>
+    </div>
+
+    <div class="dessert">
+      <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94">
+      <h3>Круассан</h3>
+      <span>190 ₽</span>
+    </div>
+
+    <div class="dessert">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+      <h3>Тирамису</h3>
+      <span>320 ₽</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Coffee & Go · Premium coffee experience</p>
+</footer>
+<section id="detail" class="detail hidden">
+  <button class="back">← Назад</button>
+
+  <div class="detail-box">
+    <img id="detail-img">
+    <div class="detail-text">
+      <h1 id="detail-title"></h1>
+      <p id="detail-desc"></p>
+      <ul id="detail-info"></ul>
+    </div>
+  </div>
+</section>
+</body>
+<script>
+const data = {
+  "Американо":{
+    img:"https://images.unsplash.com/photo-1511920170033-f8396924c348",
+    desc:"Классический черный кофе без молока.",
+    info:["☕ 100% Arabica","🔥 Без сахара","⚡ Максимум бодрости"]
+  },
+  "Капучино":{
+    img:"https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+    desc:"Идеальный баланс эспрессо и молочной пены.",
+    info:["🥛 Плотная пена","☕ Средняя крепость","💛 Нежный вкус"]
+  },
+  "Латте":{
+    img:"https://images.unsplash.com/photo-1521302080371-2f37b03f6a1c",
+    desc:"Мягкий и сливочный кофейный напиток.",
+    info:["🥛 Много молока","✨ Лёгкий вкус","☕ Мягкий"]
+  },
+  "Раф":{
+    img:"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085",
+    desc:"Сливочный кофе с ванильными нотами.",
+    info:["🍦 Сливки","🌿 Ваниль","💎 Авторский рецепт"]
+  },
+  "Флэт уайт":{
+    img:"https://images.unsplash.com/photo-1541167760496-1628856ab772",
+    desc:"Крепкий кофе с минимальной пеной.",
+    info:["☕ Крепкий","🥛 Немного молока","🎯 Для ценителей"]
+  },
+  "Чизкейк":{
+    img:"https://images.unsplash.com/photo-1505250469679-203ad9ced0cb",
+    desc:"Нежный сливочный десерт.",
+    info:["🍰 Крем чиз","🍓 Ягоды","💖 Хит"]
+  },
+  "Круассан":{
+    img:"https://images.unsplash.com/photo-1495147466023-ac5c588e2e94",
+    desc:"Французская классика.",
+    info:["🥐 Слоёное тесто","🧈 Масло","🇫🇷 Франция"]
+  },
+  "Тирамису":{
+    img:"https://images.unsplash.com/photo-1519681393784-d120267933ba",
+    desc:"Итальянский кофейный десерт.",
+    info:["☕ Эспрессо","🍫 Какао","🇮🇹 Италия"]
+  }
+};
+
+const main = document.querySelectorAll(".hero, .section, footer");
+const detail = document.getElementById("detail");
+
+document.querySelectorAll(".card, .dessert").forEach(card=>{
+  card.onclick = ()=>{
+    const name = card.querySelector("h3").innerText;
+    const item = data[name];
+
+    document.getElementById("detail-img").src = item.img;
+    document.getElementById("detail-title").innerText = name;
+    document.getElementById("detail-desc").innerText = item.desc;
+
+    const ul = document.getElementById("detail-info");
+    ul.innerHTML="";
+    item.info.forEach(i=>{
+      const li=document.createElement("li");
+      li.innerText=i;
+      ul.appendChild(li);
+    });
+
+    main.forEach(e=>e.style.display="none");
+    detail.classList.remove("hidden");
+    window.scrollTo(0,0);
+  };
+});
+
+document.querySelector(".back").onclick=()=>{
+  detail.classList.add("hidden");
+  main.forEach(e=>e.style.display="block");
+};
+</script>
+
+</html>
